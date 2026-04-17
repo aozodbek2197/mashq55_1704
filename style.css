@@ -1,0 +1,23 @@
+/* 1-mashq */
+::-webkit-scrollbar {
+    width: 8px;
+}
+/* 2-mashq */
+::-webkit-scrollbar-thumb {
+    background: gray;
+}
+/* 3-mashq */
+footer {
+    position: sticky;
+    bottom: 0;
+}
+/* 4-mashq */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+/* 5-mashq */
+.container {
+    display: flex;
+    gap: 10px;
+}
